@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="../OOP-Lab7/SimpleClassLibrary/SimpleClassLibrary.csproj" />
+  <Project Path="Dictionary/Dictionary.csproj" />
+  <Project Path="List/List.csproj" />
+</Solution>
